@@ -1,7 +1,10 @@
 {
+  "name": "my-ai",
+  "version": "1.0.0",
+  "type": "module",
   "scripts": {
     "build": "vite build",
-    "deploy": "wrangler deploy",
+    "deploy": "npm run build && wrangler deploy",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -10,6 +13,5 @@
     "react": "latest",
     "react-dom": "latest",
     "wrangler": "latest"
-  },
-  "devDependencies": {}
+  }
 }
