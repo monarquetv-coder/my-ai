@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "build": "vite build",
+    "deploy": "wrangler deploy",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "wrangler": "latest"
+  },
+  "devDependencies": {}
+}
