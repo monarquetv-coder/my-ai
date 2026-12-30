@@ -1,4 +1,4 @@
-
+{
   "name": "my-ai",
   "version": "1.0.0",
   "type": "module",
@@ -15,6 +15,6 @@
     "react-dom": "latest",
     "wrangler": "latest"
   }
-  }
+}
 
 
